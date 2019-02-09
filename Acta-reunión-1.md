@@ -5,7 +5,7 @@ Hora de inicio: 14:00 horas
 
 Hora de termino: 15:00 horas
 
-Lugar de la reunión: laboratorio L-01 de la Escuela de Ingeniería Informática de la Universidad de Oviedo
+Lugar de la reunión: laboratorio L-01 de la Escuela de Ingeniería Informática de Oviedo
 
 
 ## PARTICIPANTES
