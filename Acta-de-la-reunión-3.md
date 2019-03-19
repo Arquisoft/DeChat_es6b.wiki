@@ -1,11 +1,11 @@
-ACTA
+# ACTA
 Fecha: 19 de marzo de 2019
 
 Hora de inicio: 14:15 horas
 
 Lugar de la reunión: laboratorio L-01 de la Escuela de Ingeniería Informática de Oviedo
 
-PARTICIPANTES
+## PARTICIPANTES
 Carlos Álvarez Rábano
 
 Cristina Ruiz De Bucesta Crespo
@@ -16,10 +16,10 @@ Iván Gómez Pinta
 
 Sara García Rodríguez
 
-OBJETIVO
+## OBJETIVO
 Definir las tareas a realizar para el tercer entregable
 
-DECISIONES
+## DECISIONES
 1. Pruebas TDD y Cobertura
 2. Pruebas BDD - Historias de usuario pruebas de aceptación
 3. Pulir la interfaz del chat
